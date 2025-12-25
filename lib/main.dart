@@ -9,7 +9,7 @@ void main() {
   runApp(const UniqloApp());
 
 }
- 
+
 class UniqloApp extends StatelessWidget {
 
   const UniqloApp({super.key});
